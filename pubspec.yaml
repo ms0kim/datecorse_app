@@ -1,0 +1,73 @@
+name: datecourse_app
+description: AI 기반 데이트/모임 코스 추천 및 일정 관리 앱
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Network & API
+  http: ^1.1.2
+  dio: ^5.4.0
+
+  # Data Models
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  # Map
+  flutter_naver_map: ^1.2.3
+
+  # Database
+  supabase_flutter: ^2.3.2
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # Notifications
+  flutter_local_notifications: ^16.3.0
+
+  # Live Activity (iOS)
+  live_activities: ^1.8.1
+
+  # Utilities
+  uuid: ^4.2.2
+  intl: ^0.19.0
+  url_launcher: ^6.2.2
+
+  # Authentication
+  kakao_flutter_sdk_user: ^1.9.1    # 카카오 로그인
+  sign_in_with_apple: ^5.0.0        # Apple 로그인
+  flutter_secure_storage: ^9.0.0    # 토큰 저장
+
+  # UI
+  cupertino_icons: ^1.0.6
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+  # Code Generation
+  build_runner: ^2.4.8
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+  riverpod_generator: ^2.3.9
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/markers/
+    - assets/icons/
